@@ -16,7 +16,7 @@ Para este trabajo se utilizó SalesFINAL12312016.csv
 - La descripción de Kaggle no coincide con los datos reales, que son ventas de bebidas alcohólicas.
 
 
-Se tomó solo enero de 2016 para hacer el análisis, lo que redujo el data set a 937.596 filas, 79 tiendas y 116 proveedores. 
+Se tomó solo enero de 2016 para hacer el análisis, lo que redujo el dataset a 937.596 filas, 79 tiendas y 116 proveedores. 
 Se excluyó febrero porque tiene solo datos de 11 de las 79 tiendas totales.
 
 En cuanto a la limpieza de datos: 
@@ -25,11 +25,11 @@ En cuanto a la limpieza de datos:
 
 - Se eliminaron espacios en blanco de la columna VendorName.
 
-- Busqueda de duplicados y nulos.
+- Búsqueda de duplicados y nulos.
 
 - Revisión de outliers en SalesPrice.
 
-- Se realizaron cuatro analisis en google colab.
+- Se realizaron cuatro análisis en google colab.
 
 - Dashboard en Power BI.
 
@@ -42,10 +42,10 @@ A partir del análisis se determinó que:
 
 - Viernes y sábado concentran cerca del 50% de la facturación.
 
-- Las botellas de 1,75 L son las de mayor proporción en facturación mientras que las de 50 mL lideran por unidades.
+- Las botellas de 1,75 L son las de mayor proporción en facturación(9 de cada 10), mientras que las de 50 mL lideran por unidades.
 
 
-El repositorio esta compuesto por data/raw, notebooks y el dashboard.
+El repositorio está compuesto por data/raw, notebooks y el dashboard.
 
 
 El dashboard se hizo con Power BI, tiene 3 indicadores: ventas totales, unidades totales y cantidad de proveedores, 4 gráficos y un filtro por tienda, todo sobre enero. Se cargó en .pbix y PDF.
