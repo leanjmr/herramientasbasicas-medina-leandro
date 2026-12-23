@@ -42,7 +42,7 @@ A partir del análisis se determinó que:
 
 - Viernes y sábado concentran cerca del 50% de la facturación.
 
-- Las botellas de 1,75 L son las de mayor proporción en facturación(9 de cada 10), mientras que las de 50 mL lideran por unidades.
+- 9 de los 10 productos más facturados son botellas de 1.75L, mientras que las de 50 mL lideran por unidades.
 
 
 El repositorio está compuesto por data/raw, notebooks y el dashboard.
