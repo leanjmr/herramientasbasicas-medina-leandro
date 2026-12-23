@@ -67,4 +67,4 @@ Solo cubre un mes y no incluye costos ni márgenes, por lo que no mide rentabili
 
 Citas:
 
-Dataset: Inventory Analysis Case Study (Kaggle). Herramientas: Python (pandas, matplotlib, seaborn), Google Colab y Microsoft Power BI Desktop.
+Dataset: Inventory Analysis Case Study (Kaggle). Licencia del dataset: Apache 2.0. Herramientas: Python (pandas, matplotlib, seaborn), Google Colab y Microsoft Power BI Desktop.
